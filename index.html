@@ -629,17 +629,6 @@
       width: 100%; max-width: 1100px; height: 1px; margin: 0 auto 120px;
       background: linear-gradient(90deg, transparent, rgba(94,40,124,0.4), transparent);
     }
-    .handwriting-path {
-      stroke-dasharray: 700;
-      stroke-dashoffset: 700;
-      filter: drop-shadow(0 0 4px rgba(255,255,255,0.5));
-    }
-    .handwriting-circle.animate .handwriting-path {
-      animation: drawCircle 1.4s cubic-bezier(.43,.13,.23,.96) forwards;
-    }
-    @keyframes drawCircle {
-      to { stroke-dashoffset: 0; }
-    }
     .browser-mockup {
       border-radius: 14px; overflow: hidden;
       border: 1px solid rgba(94,40,124,0.3);
@@ -1295,16 +1284,7 @@
   <div class="results-inner">
     <div class="results-header">
       <div class="section-label reveal" style="justify-content:center;">Results</div>
-      <div class="reveal reveal-delay-1" style="position:relative; display:inline-block;">
-        <h2 class="section-headline" style="margin:0 auto; text-align:center;">Big Time Client Results</h2>
-        <svg class="handwriting-circle" viewBox="0 0 560 30" xmlns="http://www.w3.org/2000/svg" style="position:absolute; left:50%; bottom:-14px; transform:translateX(-50%); width:88%; height:24px; pointer-events:none; overflow:visible;">
-          <path class="handwriting-path"
-            d="M8 16
-               C 120 24, 280 6, 400 14
-               C 460 18, 500 10, 552 15"
-            fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </div>
+      <h2 class="section-headline reveal reveal-delay-1" style="margin:0 auto; text-align:center;">Big Time Client Results</h2>
     </div>
 
     <!-- Case Study: Painting By Jen -->
